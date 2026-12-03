@@ -122,6 +122,9 @@
   </a>
 </p>
 
+### Github Wrap 2026
+[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=the-madhankumar&theme=0)](https://git-wrapped.com/profiles/the-madhankumar)
+
 
 ## 🔗 Connect with Me
 <p align="center">
