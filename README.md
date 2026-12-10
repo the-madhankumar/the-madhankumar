@@ -3,8 +3,6 @@
   <img src="https://www.gitskins.com/api/section/pet-device?username=the-madhankumar&mode=dark&v=2026-11-11" width="100%" alt="MADHAN KUMAR M's code pet" />
 </picture></a>
 
-<sub>My pet grows with my real contributions: a 13-week streak fills its meter, a full year of weeks makes it glow, and two quiet weeks put it to sleep until my next commit.</sub>
-
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-about?username=the-madhankumar&mode=light&v=2026-11-11" />
   <img src="https://www.gitskins.com/api/section/pet-about?username=the-madhankumar&mode=dark&v=2026-11-11" width="100%" alt="About MADHAN KUMAR M: Frontend or full-stack engineer" />
@@ -23,6 +21,22 @@
   <img src="https://www.gitskins.com/api/section/pet-log?username=the-madhankumar&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
 </picture>
 
-<a href="https://github.com/the-madhankumar">GitHub</a> · <a href="https://the-madhankumar.github.io">Website</a> · <a href="https://x.com/the_madhankumar">X</a>
+<div align="center">
 
-<sub>Code Pet · fed by my real contributions · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=the-madhankumar">GitSkins</a></sub>
+<a href="https://the-madhankumar.github.io">
+  <img src="https://img.shields.io/badge/✦_PORTFOLIO-0D1117?style=for-the-badge&labelColor=0D1117&color=1F6FEB" alt="Portfolio" />
+</a>
+&nbsp;
+<a href="https://github.com/the-madhankumar">
+  <img src="https://img.shields.io/badge/⌘_GITHUB-0D1117?style=for-the-badge&labelColor=0D1117&color=30363D" alt="GitHub" />
+</a>
+&nbsp;
+<a href="https://x.com/the_madhankumar">
+  <img src="https://img.shields.io/badge/𝕏_LET'S_CONNECT-0D1117?style=for-the-badge&labelColor=0D1117&color=30363D" alt="X" />
+</a>
+
+<br />
+
+<sub>BUILDING · EXPERIMENTING · SHARING</sub>
+
+</div>
