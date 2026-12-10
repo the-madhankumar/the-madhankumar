@@ -1,42 +1,54 @@
-<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=the-madhankumar"><picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-device?username=the-madhankumar&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/pet-device?username=the-madhankumar&mode=dark&v=2026-11-11" width="100%" alt="MADHAN KUMAR M's code pet" />
-</picture></a>
-
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-about?username=the-madhankumar&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/pet-about?username=the-madhankumar&mode=dark&v=2026-11-11" width="100%" alt="About MADHAN KUMAR M: Frontend or full-stack engineer" />
-</picture>
-
-<a href="https://github.com/the-madhankumar/AURA"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-card?username=the-madhankumar&i=0&r=AURA&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/pet-card?username=the-madhankumar&i=0&r=AURA&mode=dark&v=2026-11-11" width="49%" alt="AURA: " /></picture></a> <a href="https://github.com/the-madhankumar/datahub_main"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-card?username=the-madhankumar&i=1&r=datahub_main&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/pet-card?username=the-madhankumar&i=1&r=datahub_main&mode=dark&v=2026-11-11" width="49%" alt="datahub_main: " /></picture></a>
-<a href="https://github.com/Harish-M-2003/Squig-next"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-card?username=the-madhankumar&i=2&r=Squig-next&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/pet-card?username=the-madhankumar&i=2&r=Squig-next&mode=dark&v=2026-11-11" width="49%" alt="Squig-next: Squig Documentation Landing Page" /></picture></a> <a href="https://github.com/jawagalsrinath/DR_FREE"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-card?username=the-madhankumar&i=3&r=DR_FREE&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/pet-card?username=the-madhankumar&i=3&r=DR_FREE&mode=dark&v=2026-11-11" width="49%" alt="DR_FREE: " /></picture></a>
-
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-stack?username=the-madhankumar&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/pet-stack?username=the-madhankumar&mode=dark&v=2026-11-11" width="100%" alt="Languages: Python, Jupyter Notebook, JavaScript, HTML, Dart, CSS" />
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-log?username=the-madhankumar&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/pet-log?username=the-madhankumar&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
-</picture>
+## Code, curiosity & accessibility
 
 <div align="center">
 
-<a href="https://the-madhankumar.github.io">
-  <img src="https://img.shields.io/badge/✦_PORTFOLIO-0D1117?style=for-the-badge&labelColor=0D1117&color=1F6FEB" alt="Portfolio" />
-</a>
-&nbsp;
-<a href="https://github.com/the-madhankumar">
-  <img src="https://img.shields.io/badge/⌘_GITHUB-0D1117?style=for-the-badge&labelColor=0D1117&color=30363D" alt="GitHub" />
-</a>
-&nbsp;
-<a href="https://x.com/the_madhankumar">
-  <img src="https://img.shields.io/badge/𝕏_LET'S_CONNECT-0D1117?style=for-the-badge&labelColor=0D1117&color=30363D" alt="X" />
-</a>
+# MADHAN KUMAR M
 
-<br />
-
-<sub>BUILDING · EXPERIMENTING · SHARING</sub>
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/hero?username=the-madhankumar&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F123907939%3Fu%3D2b1fbd10764006140ad5fa3a278fcceb3f280bd6%26v%3D4" alt="the-madhankumar hero visual" />
+</p>
 
 </div>
+
+## What I’m exploring
+
+Building useful things and learning in public.
+
+- 🏢 Studied at **Chennai Institute of Technology (CIT), Kundrathur**
+- 🏢 Working at **Prodapt, Guindy**
+- 🌐 [Website](the-madhankumar.github.io)
+- 👥 **48** followers · **59** following
+
+## Projects in practice
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/projects?username=the-madhankumar&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F123907939%3Fu%3D2b1fbd10764006140ad5fa3a278fcceb3f280bd6%26v%3D4" alt="the-madhankumar projects visual" />
+</p>
+
+## Languages & tools
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=the-madhankumar&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F123907939%3Fu%3D2b1fbd10764006140ad5fa3a278fcceb3f280bd6%26v%3D4" alt="the-madhankumar stack visual" />
+</p>
+
+## GitHub at a glance
+
+<table>
+<tr><td align="center"><b>66</b><br/><sub>repos</sub></td><td align="center"><b>2</b><br/><sub>stars</sub></td><td align="center"><b>276</b><br/><sub>contributions</sub></td></tr>
+</table>
+
+## Contribution calendar
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/heatmap?username=the-madhankumar&theme=github-dark" alt="the-madhankumar contribution activity" />
+</p>
+
+## Find me on GitHub
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/social?username=the-madhankumar&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F123907939%3Fu%3D2b1fbd10764006140ad5fa3a278fcceb3f280bd6%26v%3D4" alt="the-madhankumar social visual" />
+</p>
+
+<a href="https://github.com/the-madhankumar">GitHub</a> · <a href="https://the-madhankumar.github.io">Website</a> · <a href="https://x.com/the_madhankumar">X</a>
+
+<p align="center"><sub>MADHAN KUMAR M · <a href="https://www.gitskins.com/readme-generator?template=community-lunar-lab-3v0x">Lunar Lab</a> template by <a href="https://www.gitskins.com/creators/lunadebugs">@lunadebugs</a>, a remix of <a href="https://www.gitskins.com/readme-generator?template=indie-hacker">Indie Hacker</a> by GitSkins · generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
